@@ -1,0 +1,17 @@
+[project]
+name = "pabloagentesmas"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langgraph>=0.0.30",
+    "langchain-openai>=0.1.0",
+    "langchain-core>=0.1.52",
+    "python-dotenv>=1.0.1",
+    "openai-agents",
+    "langfuse",
+    "nest_asyncio",
+    "openinference-instrumentation-openai-agents",
+    "streamlit",
+]
